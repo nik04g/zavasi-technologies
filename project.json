@@ -1,0 +1,23 @@
+{
+  "overview": "Enterprise website for Zavasi Technologies Private Limited, an IT Infrastructure and Cybersecurity company based in Bangalore. Features a futuristic dark corporate design with neon cyan accents, animated buttons, glassmorphism cards, and a leadership section showcasing directors Nithin KV and Dilip Kumar.",
+  "features": [
+    "Multi-page enterprise website (Home, Services, Methodology, IT Solutions, Careers, Contact)",
+    "Futuristic dark theme with neon cyan cybersecurity accents",
+    "Animated buttons with gradient shimmer and glow effects",
+    "Leadership section with Directors Nithin KV and Dilip Kumar",
+    "Animated SVG hero sections with particle and cyber-grid effects",
+    "Glassmorphism cards and smooth scroll animations",
+    "Fully responsive design for mobile, tablet, and desktop",
+    "Sticky navbar with hamburger menu and Get Free Audit CTA"
+  ],
+  "category": "business",
+  "tags": [
+    "enterprise",
+    "cybersecurity",
+    "it-infrastructure",
+    "corporate-website",
+    "futuristic-design",
+    "responsive"
+  ],
+  "last_updated": "2026-04-14T07:46:30.152Z"
+}

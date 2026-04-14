@@ -1,0 +1,38 @@
+// Version: 1.0.0
+type Application__69268776 =
+  {
+    coverLetter : Text;
+    email : Text;
+    id : Nat;
+    name : Text;
+    phone : Text;
+    role : Text;
+    timestamp : Int
+  };
+type Contact__847847210 =
+  {
+    email : Text;
+    id : Nat;
+    message : Text;
+    name : Text;
+    subject : Text;
+    timestamp : Int
+  };
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+actor {
+  stable applications :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Application__69268776]];
+      var elementIndex : Nat__490723111
+    };
+  stable contacts :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Contact__847847210]];
+      var elementIndex : Nat__490723111
+    };
+  stable nextApplicationId : {var value : Nat};
+  stable nextContactId : {var value : Nat}
+};

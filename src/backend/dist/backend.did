@@ -1,0 +1,27 @@
+type Contact = 
+ record {
+   email: text;
+   id: nat;
+   message: text;
+   name: text;
+   subject: text;
+   timestamp: int;
+ };
+type Application = 
+ record {
+   coverLetter: text;
+   email: text;
+   id: nat;
+   name: text;
+   phone: text;
+   role: text;
+   timestamp: int;
+ };
+service : {
+  getApplications: () -> (vec Application) query;
+  getContacts: () -> (vec Contact) query;
+  submitApplication: (name: text, email: text, phone: text, role: text,
+   coverLetter: text) -> (bool);
+  submitContact: (name: text, email: text, subject: text, message: text) ->
+   (bool);
+}
